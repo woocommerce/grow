@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-08 (4.0.0)
+### Breaking Changes 🚨
+* Use MySQL's default login method in the `prepare-mysql` action. (https://github.com/woocommerce/grow/pull/286)
+
 ## 2026-11-24 (3.1.0)
 ### New Features 🎉
 * Add pnpm support to prepare-node and use pnpm 11. (https://github.com/woocommerce/grow/pull/289)
