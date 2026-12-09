@@ -29,17 +29,17 @@ jobs:
       fail-fast: false
       matrix:
         project: ['npm']
-        node-version: ['24', '22', '20']
+        node-version: ['26', '24', '22']
         install-deps: ['yes', 'no']
         ignore-scripts: ['yes']
         include:
           - project: 'npm'
-            node-version: '24'
+            node-version: '26'
             install-deps: 'yes'
             ignore-scripts: 'no'
           # pnpm 11 needs Node.js 22.13 or later.
           - project: 'pnpm'
-            node-version: '24'
+            node-version: '26'
             install-deps: 'yes'
             ignore-scripts: 'yes'
           - project: 'pnpm'
@@ -47,16 +47,16 @@ jobs:
             install-deps: 'yes'
             ignore-scripts: 'yes'
           - project: 'pnpm'
-            node-version: '24'
+            node-version: '26'
             install-deps: 'no'
             ignore-scripts: 'yes'
           - project: 'pnpm'
-            node-version: '24'
+            node-version: '26'
             install-deps: 'yes'
             ignore-scripts: 'no'
           - project: 'pnpm'
             package-manager: 'pnpm'
-            node-version: '24'
+            node-version: '26'
             install-deps: 'yes'
             ignore-scripts: 'yes'
     steps:
@@ -212,7 +212,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
       - uses: ./packages/github-actions/actions/prepare-node
         with:
-          node-version: '24'
+          node-version: '26'
           install-deps: 'no'
       - name: Build the formatter
         working-directory: packages/github-actions
@@ -264,7 +264,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
       - uses: ./packages/github-actions/actions/prepare-node
         with:
-          node-version: '24'
+          node-version: '26'
           install-deps: 'no'
       - name: Build the formatter
         working-directory: packages/github-actions

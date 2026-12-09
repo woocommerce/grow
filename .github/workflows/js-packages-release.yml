@@ -107,7 +107,7 @@ jobs:
       - name: Prepare node
         uses: ./packages/github-actions/actions/prepare-node
         with:
-          node-version: 24
+          node-version: 26
           install-deps: "no"
 
       - name: Create and commit release build
