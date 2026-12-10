@@ -27,7 +27,7 @@ jobs:
       - name: Prepare node
         uses: woocommerce/grow/prepare-node@actions-v4
         with:
-          node-version: 24
+          node-version: 26
 
       - name: Build bundle
         run: npm run build
@@ -60,7 +60,7 @@ steps:
   - name: Prepare node
     uses: woocommerce/grow/prepare-node@actions-v4
     with:
-      node-version: 24
+      node-version: 26
       cache-dependency-path: "./packages/github-actions"
 ```
 
@@ -136,6 +136,6 @@ steps:
   - name: Prepare node
     uses: woocommerce/grow/prepare-node@actions-v4
     with:
-      node-version: 24
+      node-version: 26
       package-manager: "npm"
 ```

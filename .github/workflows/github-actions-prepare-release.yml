@@ -34,7 +34,7 @@ jobs:
       - name: Prepare node
         uses: ./packages/github-actions/actions/prepare-node
         with:
-          node-version: 24
+          node-version: 26
           install-deps: "no"
 
       # The checkout revision of this repo itself doesn't have the built actions,

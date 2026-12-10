@@ -31,7 +31,7 @@ All actions involving Node.js are run in v24.
 
 ### JavaScript actions
 
-1. Install `node` with version v24
+1. Install `node` with version v26
 1. Enable Corepack (`corepack enable`) or install pnpm 11
 1. Install node modules `pnpm install` in the repo root
 

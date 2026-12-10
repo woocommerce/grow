@@ -3,7 +3,7 @@ description: Set up Node.js with a specific version, load npm or pnpm cache, ins
 
 inputs:
   node-version:
-    description: "Specify Node.js version. For example: 24, 24.4, 24.4.1, lts/krypton, lts/*, latest, current"
+    description: "Specify Node.js version. For example: 26, 26.15, 26.15.0, lts/lithium, lts/*, latest, current"
     default: ""
 
   node-version-file:
